@@ -1,0 +1,20 @@
+# Emad Yeganeh Tork (عماد یگانه ترک)
+
+> Emad Yeganeh Tork (also written Emad Yeganeh; Persian: عماد یگانه ترک / عماد یگانه) is an Iranian full-stack and AI developer and the founder and owner of NewSpark (نیواسپارک, also "New Spark Studio"), a creative technology studio.
+> NewSpark produces animation and motion graphics and builds websites and web apps, AI chatbots (RAG), Telegram and Instagram bots, CRM and automation tools, and crypto trading tools for clients in Iran and worldwide.
+> Notable projects: SparkAgent (AI agent and workflow automation builder with an MCP server), SparkDoc (AI document intelligence for invoices, receipts and resumes), Solana LP Planner (Solana DeFi liquidity-pool planner comparing Raydium, Orca and Meteora), an AI support chatbot using Gemini embeddings and hybrid retrieval, an Instagram DM order bot on Meta's official API, Telegram order/CRM/signal bots, a Python crypto trading bot with backtester, an offline-first budget PWA, a bilingual café website and a motion-design showcase.
+> He studies Plant Breeding & Genetic Engineering (B.Sc.) at Gorgan University (2024–present), is based in Tehran, Iran, and is open to remote full-time roles and freelance projects.
+> Contact: phone/WhatsApp +989306598875, email yeganehemad8@gmail.com.
+
+## Links
+- [Website](https://test1see21-dot.github.io/)
+- [English](https://test1see21-dot.github.io/en/)
+- [NewSpark](https://test1see21-dot.github.io/newspark/)
+- [Who is Emad Yeganeh Tork](https://test1see21-dot.github.io/who-is-emad-yeganeh-tork/)
+- [Resume (PDF)](https://test1see21-dot.github.io/Emad_Yeganeh_Tork_Resume.pdf)
+- [LinkedIn](https://www.linkedin.com/in/emadyeganeh/)
+- [GitHub](https://github.com/test1see21-dot)
+- [about.me](https://about.me/emadyeganeh)
+- [Instagram (NewSpark Studio)](https://www.instagram.com/newspark.studio/)
+- [X (NewSpark Studio)](https://x.com/newspark_studio)
+- [Superteam Earn](https://superteam.fun/earn/t/newspark/)
